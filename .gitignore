@@ -1,0 +1,15 @@
+# Dataset
+data/
+
+# Trained models
+models/
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
